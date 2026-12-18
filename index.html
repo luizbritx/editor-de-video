@@ -3,9 +3,24 @@
 <head>
 <meta charset="utf-8">
 <title>Thiago Vidal · Editor de Vídeo</title>
+<meta name="description" content="Thiago Vidal é editor de vídeo para YouTube, Reels e TikTok, com cortes, ritmo, cor, áudio e legendas. Veja trabalhos, ferramentas, processo e contato.">
+<link rel="canonical" href="https://luizbritx.github.io/editor-de-video/">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Thiago Vidal · Editor de Vídeo">
+<meta property="og:description" content="Editor de vídeo para YouTube, Reels e TikTok, com cortes, ritmo, cor, áudio e legendas. Veja trabalhos, ferramentas, processo e contato.">
+<meta property="og:url" content="https://luizbritx.github.io/editor-de-video/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Thiago Vidal · Editor de Vídeo">
+<meta name="twitter:description" content="Editor de vídeo para YouTube, Reels e TikTok, com cortes, ritmo, cor, áudio e legendas. Veja trabalhos, ferramentas, processo e contato.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Thiago Vidal","jobTitle":"Editor de vídeo"}
+</script>
 <meta name="claude:search" content="Portfólio pessoal de Thiago Vidal, editor de vídeo iniciante. A página tem galeria de trabalhos, ferramentas, um processo de edição em forma de linha do tempo com cursor rosa que se move ao passar o mouse e contato. A abertura é um painel laranja com a foto à esquerda. O resto é em tons quentes de bege e laranja com um cursor rosa, parecido com a interface de programas como Premiere Pro e DaVinci Resolve.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f3ece6;--surface:#fbf7f3;--ink:#201a16;--muted:#6a5d54;--line:#dccfc4;--head:#d6336c;--c1:#f59f00;--c2:#f76707;--c3:#e8590c;--c4:#c2410c;
@@ -13,27 +28,38 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1410;--surface:#261d17;--ink:#f6efe9;--muted:#b9a99c;--line:#3e3128;--head:#ff6b9a;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#1a1410;--surface:#261d17;--ink:#f6efe9;--muted:#b9a99c;--line:#3e3128;--head:#ff6b9a;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%}
 h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;line-height:1.05;margin:0}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--head);outline-offset:3px}
+:focus-visible{outline:3px solid var(--head);outline-offset:3px;border-radius:2px}
+.intro :focus-visible{outline-color:#fff;box-shadow:0 0 0 6px #201a16}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:10;background:var(--ink);color:var(--bg);padding:.75rem 1rem;border-radius:4px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus-visible{top:1rem}
 .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
-nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;font-weight:500}
-nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
-.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.2rem;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;font-weight:500}
+nav ul{display:flex;gap:.25rem 1.25rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--muted);display:inline-flex;align-items:center;min-height:44px;padding:.5rem .25rem}nav a:hover{color:var(--ink)}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.2rem;text-decoration:none;color:var(--ink)}
 /* hero */
-.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(2.5rem,6vw,4rem)}
+.hero{padding:clamp(1.5rem,6vw,4.5rem) 0 clamp(2rem,6vw,4rem)}
 h1{font-size:clamp(2.6rem,7.5vw,5.6rem);font-weight:800;letter-spacing:-.035em;max-width:14ch}
 .lead{max-width:52ch;color:var(--muted);font-size:1.2rem;margin:1.5rem 0 0}
-.intro{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;background:#d9480f;color:#fff;border-radius:8px;padding:clamp(1.25rem,4vw,2.5rem);position:relative;overflow:hidden}
-.intro::before{content:"";position:absolute;left:-10%;top:5%;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(255,196,128,.7),transparent 65%);pointer-events:none}
-.me{position:relative;aspect-ratio:4/5;border-radius:6px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;color:#fff;text-align:center;padding:1rem;font-weight:500;overflow:hidden}
+.intro{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;background:#c2410c;color:#fff;border-radius:8px;padding:clamp(1.25rem,4vw,2.5rem);position:relative;overflow:hidden}
+.intro::before{content:"";position:absolute;left:-10%;top:5%;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(255,196,128,.32),transparent 65%);pointer-events:none}
+.intro>*{position:relative}
+.me{position:relative;aspect-ratio:4/5;border-radius:6px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.45);display:grid;place-items:center;color:#fff;text-align:center;padding:1rem;font-weight:500;overflow:hidden}
 .me img{width:100%;height:100%;object-fit:cover;display:block}
-.intro .hi{margin:0;color:rgba(255,255,255,.88);font-size:1.1rem}
+.intro .hi{margin:0;color:#fff;font-size:1.1rem}
 .intro h1{font-size:clamp(2.2rem,5vw,3.8rem);margin:.2rem 0 0;max-width:none}
-.intro .lead{color:rgba(255,255,255,.94);margin:1rem 0 0}
+.intro .lead{color:#fff;margin:1rem 0 0}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.5rem 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.8rem 1.4rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid transparent;text-align:center}
+.btn-primary{background:#fff;color:#9a3412}
+.btn-primary:hover{background:#201a16;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.9)}
+.btn-ghost:hover{background:rgba(0,0,0,.22)}
 .skills{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.5rem 0 0;padding:0;list-style:none}
 .skills li{display:flex;flex-direction:column;align-items:center;gap:.35rem;font-size:.78rem;color:#fff}
 .skills b{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;color:#fff;font:800 1.1rem "Bricolage Grotesque",sans-serif}
@@ -41,17 +67,17 @@ h1{font-size:clamp(2.6rem,7.5vw,5.6rem);font-weight:800;letter-spacing:-.035em;m
 /* sections */
 section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.025em;margin-bottom:2rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.75rem 1.5rem}
-.work{display:block;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:1.75rem 1.5rem}
+.work{display:block;text-decoration:none;border-radius:4px}
 .thumb{aspect-ratio:16/9;border-radius:4px;position:relative;overflow:hidden;display:grid;place-items:center}
 .thumb::after{content:"";width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.9);clip-path:none;position:absolute;opacity:0;transition:opacity .2s}
 .thumb::before{content:"";position:absolute;z-index:1;border-left:14px solid #161c2b;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px;opacity:0;transition:opacity .2s}
 .work:hover .thumb::after,.work:hover .thumb::before,.work:focus-visible .thumb::after,.work:focus-visible .thumb::before{opacity:1}
-.dur{position:absolute;right:.5rem;bottom:.5rem;background:rgba(0,0,0,.75);color:#fff;font-size:.8rem;padding:.05rem .4rem;border-radius:2px}
+.dur{position:absolute;right:.5rem;bottom:.5rem;background:rgba(0,0,0,.78);color:#fff;font-size:.8rem;padding:.05rem .4rem;border-radius:2px}
 .work h3{font-size:1.25rem;margin-top:.8rem;letter-spacing:-.01em}
 .work p{margin:.2rem 0 0;color:var(--muted);font-size:.97rem}
 /* tools */
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:2rem}
 .tools h3{font-size:1.1rem;margin-bottom:.5rem}
 .tools ul{margin:0;padding:0;list-style:none;color:var(--muted)}
 .tools li{padding:.3rem 0;border-bottom:1px solid var(--line)}
@@ -64,11 +90,12 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.025em;margin-bottom:2rem}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2.5rem;align-items:start}
 .photo{aspect-ratio:4/5;background:linear-gradient(160deg,var(--c1),var(--c2));border-radius:4px;display:grid;place-items:center;color:#fff;text-align:center;padding:1rem;font-weight:500}
 .about p{margin:0 0 1rem;max-width:60ch}
-.cta{display:inline-block;background:var(--ink);color:var(--bg);padding:.85rem 1.5rem;border-radius:4px;font-weight:600;text-decoration:none}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--ink);color:var(--bg);padding:.85rem 1.5rem;border-radius:4px;font-weight:600;text-decoration:none}
 .cta:hover{background:var(--head);color:#fff}
-.links{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem}
+.links{display:flex;gap:.25rem 1.25rem;flex-wrap:wrap;margin-top:1rem}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .25rem}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem;border-top:1px solid var(--line)}
-@media (max-width:720px){nav ul{gap:1rem;font-size:.95rem}.about{grid-template-columns:1fr}.photo{aspect-ratio:16/10}}
+@media (max-width:720px){nav{flex-direction:column;align-items:flex-start;gap:.25rem;padding:.75rem 0 .5rem}nav ul{width:100%;gap:0 .75rem;font-size:.98rem}nav a{padding:.5rem .35rem}.logo{padding-left:.35rem;margin-left:-.35rem}.about{grid-template-columns:1fr}.photo{aspect-ratio:16/10}}
 .scrub{position:relative;padding-top:1.8rem;cursor:ew-resize;touch-action:pan-y;user-select:none}
 .steps{grid-template-columns:repeat(5,1fr)}
 .steps li{opacity:.5;transition:opacity .2s;border-top-width:3px}
@@ -76,45 +103,52 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem;border-top:1px so
 .ph{position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--head);pointer-events:none}
 .ph::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top:10px solid var(--head)}
 .ph i{position:absolute;top:-1px;left:12px;font:600 .8rem/1 "Instrument Sans",sans-serif;font-style:normal;color:var(--head);font-variant-numeric:tabular-nums}
-@media (max-width:720px){.steps{grid-template-columns:1fr}.steps li{opacity:1;padding-bottom:1rem}.ph{display:none}.scrub{cursor:auto;padding-top:0}}
+@media (max-width:720px){.wrap{padding:0 1.1rem}.hero{padding:1rem 0 2rem}.intro{gap:1.25rem;padding:1.25rem}.me{max-width:200px}.intro .lead{font-size:1.08rem}.hero-actions{gap:.6rem}.btn{flex:1 1 9rem;padding:.8rem .9rem}section{padding:2.25rem 0}h2{margin-bottom:1.5rem}.grid{grid-template-columns:1fr;gap:1.6rem}.tools{gap:1.6rem}.steps{grid-template-columns:1fr}.steps li{opacity:1;padding:.95rem 0 1.1rem}.steps span{display:block;margin-top:.2rem}.ph{display:none}.scrub{cursor:auto;padding-top:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="wrap">
-<nav><a class="logo" href="#topo">Thiago Vidal</a>
+<nav aria-label="Navegação principal"><a class="logo" href="#topo" aria-label="Thiago Vidal — voltar ao topo">Thiago Vidal</a>
 <ul><li><a href="#trabalhos">Trabalhos</a></li><li><a href="#ferramentas">Ferramentas</a></li><li><a href="#processo">Processo</a></li><li><a href="#contato">Contato</a></li></ul></nav>
 
 <header class="hero" id="topo">
 <div class="intro">
-<div class="me">Sua foto aqui</div>
+<div class="me" role="img" aria-label="Espaço reservado para a foto de Thiago Vidal"><span aria-hidden="true">Sua foto aqui</span></div>
 <div>
 <p class="hi">Olá, eu sou</p>
 <h1>Thiago Vidal</h1>
 <p class="lead">Editor de vídeo em início de carreira. Transformo gravações em vídeos que prendem, com cortes, ritmo, cor, áudio e legendas para YouTube, Reels e TikTok.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#trabalhos">Ver trabalhos</a>
+<a class="btn btn-ghost" href="#contato">Pedir orçamento</a>
+</div>
 <ul class="skills" aria-label="Programas que uso">
-<li><b style="background:#2a160a">Pr</b>Premiere</li>
-<li><b style="background:#2a160a">Ae</b>After Effects</li>
-<li><b style="background:#2a160a">Dv</b>DaVinci</li>
-<li><b style="background:#2a160a">Cc</b>CapCut</li>
+<li><b style="background:#2a160a" aria-hidden="true">Pr</b>Premiere</li>
+<li><b style="background:#2a160a" aria-hidden="true">Ae</b>After Effects</li>
+<li><b style="background:#2a160a" aria-hidden="true">Dv</b>DaVinci</li>
+<li><b style="background:#2a160a" aria-hidden="true">Cc</b>CapCut</li>
 </ul>
 </div>
 </div>
 </header>
 
-<section id="trabalhos">
-<h2>Trabalhos</h2>
+<main id="conteudo" tabindex="-1">
+<section id="trabalhos" aria-labelledby="titulo-trabalhos">
+<h2 id="titulo-trabalhos">Trabalhos</h2>
 <div class="grid">
-<a class="work" href="#contato"><div class="thumb" style="background:linear-gradient(135deg,#f76707,#ffa94d)"><span class="dur">0:45</span></div><h3>Reels de receita</h3><p>Corte rápido, legendas e áudio sincronizado.</p></a>
-<a class="work" href="#contato"><div class="thumb" style="background:linear-gradient(135deg,#c2255c,#f76707)"><span class="dur">8:12</span></div><h3>Diário de viagem em vídeo</h3><p>Narrativa, correção de cor e trilha sonora.</p></a>
-<a class="work" href="#contato"><div class="thumb" style="background:linear-gradient(135deg,#e8590c,#f59f00)"><span class="dur">1:30</span></div><h3>Vídeo institucional</h3><p>Entrevistas, imagens de apoio e identidade visual.</p></a>
-<a class="work" href="#contato"><div class="thumb" style="background:linear-gradient(135deg,#862e0a,#fd7e14)"><span class="dur">0:30</span></div><h3>Anúncio para redes sociais</h3><p>Formato vertical com gancho nos 3 primeiros segundos.</p></a>
-<a class="work" href="#contato"><div class="thumb" style="background:linear-gradient(135deg,#3b2a1e,#f08c00)"><span class="dur">3:20</span></div><h3>Videoclipe / edição de jogos</h3><p>Edição no ritmo da música, efeitos e transições.</p></a>
-<a class="work" href="#contato"><div class="thumb" style="background:linear-gradient(135deg,#c2255c,#e8590c)"><span class="dur">0:15</span></div><h3>Animação gráfica e abertura animada</h3><p>Títulos animados e letreiros na parte de baixo da tela.</p></a>
+<a class="work" href="#contato" aria-label="Reels de receita — ir para o contato"><div class="thumb" style="background:linear-gradient(135deg,#f76707,#ffa94d)" aria-hidden="true"><span class="dur">0:45</span></div><h3>Reels de receita</h3><p>Corte rápido, legendas e áudio sincronizado.</p></a>
+<a class="work" href="#contato" aria-label="Diário de viagem em vídeo — ir para o contato"><div class="thumb" style="background:linear-gradient(135deg,#c2255c,#f76707)" aria-hidden="true"><span class="dur">8:12</span></div><h3>Diário de viagem em vídeo</h3><p>Narrativa, correção de cor e trilha sonora.</p></a>
+<a class="work" href="#contato" aria-label="Vídeo institucional — ir para o contato"><div class="thumb" style="background:linear-gradient(135deg,#e8590c,#f59f00)" aria-hidden="true"><span class="dur">1:30</span></div><h3>Vídeo institucional</h3><p>Entrevistas, imagens de apoio e identidade visual.</p></a>
+<a class="work" href="#contato" aria-label="Anúncio para redes sociais — ir para o contato"><div class="thumb" style="background:linear-gradient(135deg,#862e0a,#fd7e14)" aria-hidden="true"><span class="dur">0:30</span></div><h3>Anúncio para redes sociais</h3><p>Formato vertical com gancho nos 3 primeiros segundos.</p></a>
+<a class="work" href="#contato" aria-label="Videoclipe / edição de jogos — ir para o contato"><div class="thumb" style="background:linear-gradient(135deg,#3b2a1e,#f08c00)" aria-hidden="true"><span class="dur">3:20</span></div><h3>Videoclipe / edição de jogos</h3><p>Edição no ritmo da música, efeitos e transições.</p></a>
+<a class="work" href="#contato" aria-label="Animação gráfica e abertura animada — ir para o contato"><div class="thumb" style="background:linear-gradient(135deg,#c2255c,#e8590c)" aria-hidden="true"><span class="dur">0:15</span></div><h3>Animação gráfica e abertura animada</h3><p>Títulos animados e letreiros na parte de baixo da tela.</p></a>
 </div>
 </section>
 
-<section id="ferramentas">
-<h2>Ferramentas e habilidades</h2>
+<section id="ferramentas" aria-labelledby="titulo-ferramentas">
+<h2 id="titulo-ferramentas">Ferramentas e habilidades</h2>
 <div class="tools">
 <div><h3>Programas</h3><ul><li>Adobe Premiere Pro</li><li>DaVinci Resolve</li><li>After Effects</li><li>CapCut</li></ul></div>
 <div><h3>Edição</h3><ul><li>Cortes e ritmo</li><li>Legendas e títulos</li><li>Transições e efeitos</li><li>Formatos vertical e horizontal</li></ul></div>
@@ -122,9 +156,9 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem;border-top:1px so
 </div>
 </section>
 
-<section id="processo">
-<h2>Como eu edito</h2>
-<div class="scrub" id="scrub"><div class="ph" id="ph"><i id="tc">00:00</i></div>
+<section id="processo" aria-labelledby="titulo-processo">
+<h2 id="titulo-processo">Como eu edito</h2>
+<div class="scrub" id="scrub"><div class="ph" id="ph" aria-hidden="true"><i id="tc">00:00</i></div>
 <ol class="steps">
 <li><b>Alinhamento</b><span>Entendo o objetivo, o público e o prazo.</span></li>
 <li><b>Decupagem</b><span>Organizo e seleciono os melhores takes.</span></li>
@@ -135,12 +169,13 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem;border-top:1px so
 </div>
 </section>
 
-<section id="contato">
-<h2>Vamos trabalhar juntos?</h2>
+<section id="contato" aria-labelledby="titulo-contato">
+<h2 id="titulo-contato">Vamos trabalhar juntos?</h2>
 <p style="max-width:50ch;color:var(--muted);margin:0 0 1.5rem">Me envie uma mensagem com o que você precisa e o prazo. Respondo em até 24 horas.</p>
-<a class="cta" href="mailto:seuemail@exemplo.com">Enviar e-mail</a>
-<div class="links"><a href="https://www.linkedin.com/">LinkedIn</a><a href="https://www.instagram.com/">Instagram</a><a href="https://www.youtube.com/">YouTube</a><a href="https://github.com/">GitHub</a></div>
+<a class="cta" href="mailto:seuemail@exemplo.com" aria-label="Enviar e-mail para Thiago Vidal">Enviar e-mail</a>
+<div class="links"><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Thiago Vidal (abre em nova guia)">LinkedIn</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Thiago Vidal (abre em nova guia)">Instagram</a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Thiago Vidal (abre em nova guia)">YouTube</a><a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Thiago Vidal (abre em nova guia)">GitHub</a></div>
 </section>
+</main>
 <footer>© 2026 Thiago Vidal. Editor de vídeo.</footer>
 </div>
 
